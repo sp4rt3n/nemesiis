@@ -2,7 +2,7 @@
 
 **Pre-Auth RCE Scanner & Exploit Tool for IIS + ASP.NET Framework**
 
-> Developed by **xgh0st** · MATH LAB  
+> Developed by **xgh0st**
 > For authorized security assessments only
 
 
@@ -241,7 +241,7 @@ Apply all three updates:
 
 ## Disclaimer
 
-This tool is for **authorized security testing only**. Use it only on systems you own or have written authorization to test. Unauthorized use against any system is illegal. The developer and MATH LAB accept no liability for misuse.
+This tool is for **authorized security testing only**. Use it only on systems you own or have written authorization to test. Unauthorized use against any system is illegal. The developer accepts no liability for misuse.
 
 
-*MATH LAB · xgh0st*
+*xgh0st*
