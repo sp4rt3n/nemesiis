@@ -1,4 +1,4 @@
-# NemesIIS — CVE-2026-142748
+# NemesIIS - CVE-2026-142748
 
 **Pre-Auth RCE Scanner & Exploit Tool for IIS + ASP.NET Framework**
 
@@ -12,11 +12,11 @@
 
 - **CVSS:** 9.8 Critical  
 - **EPSS:** 0.99 (top 1% exploitation probability)  
-- **CISA KEV:** Yes — actively exploited in the wild  
-- **Wormable:** Yes — no credentials required  
+- **CISA KEV:** Yes - actively exploited in the wild  
+- **Wormable:** Yes - no credentials required  
 - **Patch:** December 8, 2026 .NET Framework Security Update  
 
-This tool covers the full assessment workflow — passive detection through active exploitation — in a single script.
+This tool covers the full assessment workflow - passive detection through active exploitation - in a single script.
 
 
 ## Features
@@ -29,7 +29,7 @@ This tool covers the full assessment workflow — passive detection through acti
 | **Command exec** | Runs arbitrary commands on the target via `WScript.Shell` |
 | **Interactive shell** | Persistent command shell on exploitable targets |
 | **WAF bypass** | Case-alternation, backslash, and combo path variants to bypass WAF rules |
-| **Scan cache** | Caches detection results locally — exploit mode skips re-scanning |
+| **Scan cache** | Caches detection results locally - exploit mode skips re-scanning |
 
 
 ## Requirements
@@ -71,7 +71,7 @@ python nemesiis.py -t https://target.example.com
 python nemesiis.py -f targets.txt
 ```
 
-`targets.txt` — one URL per line, `#` for comments:
+`targets.txt` - one URL per line, `#` for comments:
 
 ```
 https://example.gov.lk
@@ -209,22 +209,22 @@ Output:
 | T1 | HTTP response headers (Server, X-Powered-By, X-AspNet-Version) |
 | T2 | Cookie name inspection (ASP.NET_SessionId, .ASPXAUTH) |
 | T3 | Response body scan (__VIEWSTATE, NEMESIIS-RCE marker) |
-| T4 | /aspnet_client/ probe — CLR version + webshell drop zone |
+| T4 | /aspnet_client/ probe - CLR version + webshell drop zone |
 | T5 | Error-page version extraction |
 | T6 | ScriptResource/WebResource.axd handler probe |
-| T7 | Patch probe — `/(X(A))/<260s>+U+2028+rand.aspx` |
+| T7 | Patch probe - `/(X(A))/<260s>+U+2028+rand.aspx` |
 | T8 | Exact build classification vs. MSRC fixed builds |
 | T9 | Webshell drop zone scan (/App_Start/, /Config/) |
-| T10 | WinSxS traversal probe — 25 priority + 31 extended components |
+| T10 | WinSxS traversal probe - 25 priority + 31 extended components |
 
 
 ## Patch Status
 
 | Result | Meaning |
 |---|---|
-| `PATCHED` | HTTP 400 ≤16 bytes — IIS-level rejection confirmed |
-| `UNPATCHED` | Build < MSRC fixed build — not patched |
-| `WAF BLOCKED` | WAF intercepted probe — does **not** mean patched |
+| `PATCHED` | HTTP 400 ≤16 bytes - IIS-level rejection confirmed |
+| `UNPATCHED` | Build < MSRC fixed build - not patched |
+| `WAF BLOCKED` | WAF intercepted probe - does **not** mean patched |
 | `NOT DETECTED` | Server processed exploit-shaped path |
 
 
@@ -234,9 +234,9 @@ Apply all three updates:
 
 | CVE | Description |
 |---|---|
-| CVE-2026-142748 | NemesIIS — Dec 8 .NET Framework security update |
-| CVE-2026-145705 | iis2bleed — machineKey leak; Dec cumulative update |
-| CVE-2026-105519 | IIS Forms Auth bypass — separate out-of-band update |
+| CVE-2026-142748 | NemesIIS - Dec 8 .NET Framework security update |
+| CVE-2026-145705 | iis2bleed - machineKey leak; Dec cumulative update |
+| CVE-2026-105519 | IIS Forms Auth bypass - separate out-of-band update |
 
 
 ## Disclaimer
