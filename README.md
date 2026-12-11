@@ -5,7 +5,6 @@
 > Developed by **xgh0st** · MATH LAB  
 > For authorized security assessments only
 
----
 
 ## About
 
@@ -19,7 +18,6 @@
 
 This tool covers the full assessment workflow — passive detection through active exploitation — in a single script.
 
----
 
 ## Features
 
@@ -33,7 +31,6 @@ This tool covers the full assessment workflow — passive detection through acti
 | **WAF bypass** | Case-alternation, backslash, and combo path variants to bypass WAF rules |
 | **Scan cache** | Caches detection results locally — exploit mode skips re-scanning |
 
----
 
 ## Requirements
 
@@ -49,7 +46,6 @@ Install dependencies:
 pip install requests urllib3
 ```
 
----
 
 ## Installation
 
@@ -60,7 +56,6 @@ pip install requests urllib3
 python nemesiis.py --help
 ```
 
----
 
 ## Usage
 
@@ -90,7 +85,6 @@ another.gov.lk
 python nemesiis.py -f targets.txt -H report.html -o report.csv -j report.json
 ```
 
----
 
 ## Exploit Mode
 
@@ -151,7 +145,6 @@ python nemesiis.py -t https://target.example.com --exploit --arch amd64
 python nemesiis.py -t https://target.example.com --exploit --shell --proxy http://127.0.0.1:8080
 ```
 
----
 
 ## Scan Cache
 
@@ -168,7 +161,6 @@ python nemesiis.py -t https://target.example.com --cache-ttl 1 --exploit
 python nemesiis.py --clear-cache -t dummy
 ```
 
----
 
 ## All Options
 
@@ -209,7 +201,6 @@ Output:
   --no-color             Disable ANSI colours
 ```
 
----
 
 ## Detection Techniques
 
@@ -226,7 +217,6 @@ Output:
 | T9 | Webshell drop zone scan (/App_Start/, /Config/) |
 | T10 | WinSxS traversal probe — 25 priority + 31 extended components |
 
----
 
 ## Patch Status
 
@@ -237,7 +227,6 @@ Output:
 | `WAF BLOCKED` | WAF intercepted probe — does **not** mean patched |
 | `NOT DETECTED` | Server processed exploit-shaped path |
 
----
 
 ## Related CVEs
 
@@ -249,12 +238,10 @@ Apply all three updates:
 | CVE-2026-145705 | iis2bleed — machineKey leak; Dec cumulative update |
 | CVE-2026-105519 | IIS Forms Auth bypass — separate out-of-band update |
 
----
 
 ## Disclaimer
 
 This tool is for **authorized security testing only**. Use it only on systems you own or have written authorization to test. Unauthorized use against any system is illegal. The developer and MATH LAB accept no liability for misuse.
 
----
 
 *MATH LAB · xgh0st*
