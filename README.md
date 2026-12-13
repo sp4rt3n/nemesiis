@@ -1,8 +1,10 @@
 # NemesIIS - CVE-2026-142748
 
+![NemesIIS Screenshot](assets/screenshot.png)
+
 **Pre-Auth RCE Scanner & Exploit Tool for IIS + ASP.NET Framework**
 
-> Developed by **xgh0st**
+> Developed by **sp4rt3n**
 > For authorized security assessments only
 
 
